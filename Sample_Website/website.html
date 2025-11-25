@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Website</title>
+    <link rel="stylesheet" href="website.css">
+</head>
+
+<body>
+    <h1>Product Store</h1>
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search products...">
+
+        <select id="filterCategory">
+            <option value="all">All Categories</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Clothing">Clothing</option>
+            <option value="Sports">Sports</option>
+        </select>
+
+        <select id="sortPrice">
+            <option value="none">Sort By Price</option>
+            <option value="low-high">Low to High</option>
+            <option value="high-low">High to Low</option>
+        </select>
+    </div>
+    <div class="products" id="productContainer"></div>
+
+    <h2>Cart</h2>
+    <div class="cart" id="cartContainer">No items in cart.</div>
+
+
+<script src="website.js"></script>
+</body>
+
+</html>
